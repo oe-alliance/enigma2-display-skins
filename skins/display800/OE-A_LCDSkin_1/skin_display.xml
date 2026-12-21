@@ -804,7 +804,7 @@
 		<ePixmap pixmap="background.png" position="0,0" size="800,480" />
 		<widget source="entry" render="Label" position="20,20" size="720,220" font="VFD;60" foregroundColor="#e5b243" valign="center" halign="center" transparent="1" zPosition="1"/>
 		<eLabel position="0,240" size="800,4"  backgroundColor="#FF0000" />
-		<widget source="desc" render="Label" position="20,245" size="720,195" font="VFD;50" valign="center" halign="center" transparent="1" zPosition="1"/>
+		<widget source="value" render="Label" position="20,245" size="720,195" font="VFD;50" valign="center" halign="center" transparent="1" zPosition="1"/>
 	</screen>
 	
 <!-- DeviceManager2 -->

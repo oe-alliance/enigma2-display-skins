@@ -178,7 +178,7 @@
 <!-- LCD screen PluginBrowser -->
 	<screen name="PluginBrowserSummary" position="0,0" size="140,32">
 		<widget source="entry" render="RollerCharLCDLong" position="0,0" size="140,16" font="VFD;14" noWrap="1" />
-		<widget source="desc" render="RollerCharLCDLong" position="0,17" size="140,15" font="VFD;12" noWrap="1" />
+		<widget source="value" render="RollerCharLCDLong" position="0,17" size="140,15" font="VFD;12" noWrap="1" />
 	</screen>
 <!-- LCD screen Setup -->
 	<screen name="SetupSummary" position="0,0" size="140,32">

@@ -497,7 +497,7 @@
 	<screen name="PluginBrowserSummary" position="0,0" size="800,480" >
 		<widget source="entry" render="Label" position="40,40" size="720,200" font="SemiboldLCD;60" halign="center" valign="center" />
 		<eLabel position="0,242" size="800,2"  backgroundColor="#f0f0f0" />
-		<widget source="desc" render="Label" position="40,260" size="720,200" font="RegularLCD;60" halign="center" valign="center" />
+		<widget source="value" render="Label" position="40,260" size="720,200" font="RegularLCD;60" halign="center" valign="center" />
 	</screen>
 	<screen name="DeviceManager2Summary" position="0,0" size="800,480" >
 		<widget source="entry" render="Label" position="40,40" size="720,200" font="SemiboldLCD;60" halign="center" valign="center"/>

@@ -347,7 +347,7 @@
 			<convert type="ConditionalShowHide" />
 		</widget>
 		<widget source="entry" render="RollerCharLCD" position="0,0" size="143,20" font="VFD;18" noWrap="1" />
-		<widget source="desc" render="Label" position="0,21" size="143,40" font="VFD;18" />
+		<widget source="value" render="Label" position="0,21" size="143,40" font="VFD;18" />
 	</screen>
 <!-- LCD screen DeviceManager2 -->
 	<screen name="DeviceManager2Summary" position="0,0" size="256,64">
