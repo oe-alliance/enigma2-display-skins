@@ -186,7 +186,7 @@
 <!-- LCD screen PluginBrowser -->
 	<screen name="PluginBrowserSummary" position="0,0" size="256,64">
 		<widget source="entry" render="RollerCharLCDLong" position="0,0" size="256,30" font="FdLcD;28" noWrap="1" />
-		<widget source="desc" render="RollerCharLCDLong" position="0,32" size="256,28" font="FdLcD;26" noWrap="1" />
+		<widget source="value" render="RollerCharLCDLong" position="0,32" size="256,28" font="FdLcD;26" noWrap="1" />
 	</screen>
 <!-- ATV -->
 	<screen name="QuickMenuSummary" position="0,0" size="255,64">
